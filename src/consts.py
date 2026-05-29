@@ -1,0 +1,7 @@
+PATH_INPUT_DIRECTORY = "./input/"
+PATH_OUTPUT_DIRECTORY = "./output/"
+
+FILE_INPUT_EXTENSION = ".mp4"
+
+CODEC = "libmp3lame"
+BITRATE = "192k"

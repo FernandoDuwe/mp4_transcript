@@ -1,0 +1,4 @@
+SpeechRecognition==3.14.4
+moviepy==2.2.1
+pydub==0.25.1
+openai-whisper==20250625

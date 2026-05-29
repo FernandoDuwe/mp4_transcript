@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  mp4_transcript:
+    build:
+      context: .
+      dockerfile: ./Dockerfile/python_app.Dockerfile
+    volumes:
+      - .:/app
