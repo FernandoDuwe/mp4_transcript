@@ -7,6 +7,7 @@ Aplicativo Python para transcrever vídeos `.mp4` usando `openai-whisper` em amb
 - Lê arquivos `.mp4` da pasta `input/`.
 - Converte o áudio para `.mp3` na pasta `output/`.
 - Gera a transcrição em arquivo `.md` na pasta `output/`.
+- Gera também legendas em formato `.vtt` (WebVTT) na pasta `output/`.
 
 ## Pré-requisitos
 
@@ -75,3 +76,4 @@ docker run --rm -v ${PWD.Path}:/app mp4-transcript
 - O processamento considera apenas arquivos com extensão `.mp4` em `input/`.
 - O modelo Whisper carregado atualmente é `small`.
 - O projeto cria automaticamente as pastas `input/` e `output/` caso não existam.
+- Cada vídeo processado gera dois arquivos de transcrição: `.md` e `.vtt`.
